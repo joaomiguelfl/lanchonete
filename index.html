@@ -5,49 +5,72 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Lanches do João</title>
 <style>
-body{font-family:Arial;background:#fff3e0;margin:0;padding:20px;text-align:center}
-h1{color:#e65100}
-.card{background:white;padding:15px;margin:10px;border-radius:15px;box-shadow:0 2px 10px #ccc}
-button{background:#ff6d00;color:white;border:none;padding:10px 20px;border-radius:20px;font-size:16px}
-#total{font-size:22px;font-weight:bold;margin-top:20px}
+*{box-sizing:border-box}
+body{font-family:Arial;background:#fff8f0;margin:0;padding:0;text-align:center}
+header{background:linear-gradient(135deg,#ff6d00,#ffab00);color:white;padding:30px 15px;border-radius:0 0 30px 30px}
+header h1{margin:0;font-size:32px}
+header p{margin:5px 0 0;opacity:.9}
+.container{padding:15px;max-width:500px;margin:0 auto}
+.card{background:white;padding:20px;margin:15px 0;border-radius:20px;box-shadow:0 4px 15px rgba(0,0,0,.1);text-align:left;display:flex;justify-content:space-between;align-items:center}
+.card h3{margin:0;font-size:19px}
+.card span{color:#888;font-size:14px}
+.emoji{font-size:45px}
+button{background:#ff6d00;color:white;border:none;padding:12px 20px;border-radius:25px;font-size:15px;font-weight:bold}
+.carrinho{background:white;padding:20px;margin:15px 0;border-radius:20px;box-shadow:0 4px 15px rgba(0,0,0,.1)}
+#total{font-size:24px;font-weight:bold;color:#e65100}
+.limpar{background:#eee;color:#333}
 </style>
 </head>
 <body>
+<header>
 <h1>🍔 Lanches do João</h1>
-<p>Os melhores lanches da cidade!</p>
+<p>Os melhores lanches da cidade • Aberto até 23h</p>
+</header>
 
+<div class="container">
 <div class="card">
-<h3>X-Burger - R$ 15</h3>
-<button onclick="add(15,'X-Burger')">Adicionar</button>
+<div><div class="emoji">🍔</div><h3>X-Burger</h3><span>Pão, carne, queijo e salada</span><br><b>R$ 15</b></div>
+<button onclick="add(15,'X-Burger')">+ Adicionar</button>
 </div>
 
 <div class="card">
-<h3>X-Tudo - R$ 22</h3>
-<button onclick="add(22,'X-Tudo')">Adicionar</button>
+<div><div class="emoji">🍔</div><h3>X-Tudo</h3><span>Tudo que tem direito!</span><br><b>R$ 22</b></div>
+<button onclick="add(22,'X-Tudo')">+ Adicionar</button>
 </div>
 
 <div class="card">
-<h3>Batata Frita - R$ 10</h3>
-<button onclick="add(10,'Batata')">Adicionar</button>
+<div><div class="emoji">🍟</div><h3>Batata Frita</h3><span>Crocante e sequinha</span><br><b>R$ 10</b></div>
+<button onclick="add(10,'Batata')">+ Adicionar</button>
 </div>
 
+<div class="card">
+<div><div class="emoji">🥤</div><h3>Refrigerante</h3><span>Geladinho</span><br><b>R$ 6</b></div>
+<button onclick="add(6,'Refrigerante')">+ Adicionar</button>
+</div>
+
+<div class="carrinho">
+<h3>🛒 Seu Pedido</h3>
+<p id="pedido">Nenhum item ainda...</p>
 <div id="total">Total: R$ 0</div>
-<p id="pedido"></p>
-<button onclick="limpar()">Limpar Pedido</button>
+<br>
+<button class="limpar" onclick="limpar()">Limpar Pedido</button>
+</div>
+</div>
 
 <script>
 let total=0;
 let lista="";
 function add(preco,nome){
  total+=preco;
- lista+=nome+" - R$"+preco+"<br>";
+ if(lista=="") lista=nome+" - R$"+preco;
+ else lista+="<br>"+nome+" - R$"+preco;
  document.getElementById("total").innerHTML="Total: R$ "+total;
  document.getElementById("pedido").innerHTML=lista;
 }
 function limpar(){
  total=0; lista="";
  document.getElementById("total").innerHTML="Total: R$ 0";
- document.getElementById("pedido").innerHTML="";
+ document.getElementById("pedido").innerHTML="Nenhum item ainda...";
 }
 </script>
 </body>
