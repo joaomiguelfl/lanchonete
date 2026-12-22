@@ -3,86 +3,59 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lanches do João 🍔</title>
+<title>Lanches do João - SUPREMA 👑</title>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;font-family:'Poppins',Arial}
-body{margin:0;background:#FFF7F0;padding-bottom:130px}
-header{background:linear-gradient(135deg,#FF3D00,#FF8A00);color:white;padding:35px 20px 45px;text-align:center;border-radius:0 0 35px 35px}
-header h1{margin:0;font-size:34px;font-weight:900;letter-spacing:-1px}
-header p{opacity:.95;margin:8px 0}
-.badge{background:rgba(255,255,255,.25);padding:6px 14px;border-radius:20px;font-size:13px;font-weight:700}
-.container{max-width:540px;margin:-20px auto 0;padding:15px}
-h2{font-size:18px;margin:15px 5px 10px}
+body{margin:0;background:#FFF7F0;padding-bottom:220px}
+header{background:linear-gradient(135deg,#FF3D00,#FF8A00);color:white;padding:30px 20px 40px;text-align:center;border-radius:0 0 35px 35px}
+header h1{margin:0;font-size:32px;font-weight:900}
+header p{opacity:.95;margin:6px 0}
+.badge{background:white;color:#FF3D00;padding:6px 14px;border-radius:20px;font-size:13px;font-weight:700;display:inline-block;margin-top:8px}
+.search{max-width:540px;margin:-18px auto 0;padding:0 15px}
+.search input{width:100%;padding:14px 18px;border:none;border-radius:20px;box-shadow:0 5px 20px rgba(0,0,0,.12);font-size:15px;outline:none}
+.cats{max-width:540px;margin:12px auto 0;padding:0 15px;display:flex;gap:8px;overflow-x:auto}
+.cats button{border:none;background:white;padding:9px 16px;border-radius:20px;font-weight:700;white-space:nowrap;box-shadow:0 3px 10px rgba(0,0,0,.08)}
+.cats button.ativo{background:#FF3D00;color:white}
+.container{max-width:540px;margin:0 auto;padding:15px}
+h2{font-size:19px;margin:20px 5px 10px}
 .card{background:white;border-radius:22px;display:flex;overflow:hidden;margin-bottom:14px;box-shadow:0 8px 25px rgba(0,0,0,.08)}
-.card img{width:135px;height:145px;object-fit:cover}
+.card img{width:135px;height:150px;object-fit:cover}
 .info{padding:13px;flex:1;text-align:left}
 .info h3{margin:0;font-size:17px;font-weight:700}
 .info p{margin:5px 0;color:#888;font-size:12.5px;line-height:1.4}
 .row{display:flex;justify-content:space-between;align-items:center;margin-top:10px}
 .preco{font-size:20px;font-weight:900;color:#FF3D00}
 .add{background:#FF3D00;color:white;border:none;width:38px;height:38px;border-radius:50%;font-size:22px;font-weight:900}
-.carrinho{position:fixed;bottom:12px;left:12px;right:12px;background:#1A1A1A;color:white;padding:16px;border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,.3);text-align:center}
-.carrinho small{opacity:.7}
-.zap{background:#25D366;color:white;border:none;padding:13px;width:100%;border-radius:14px;font-size:16px;font-weight:700;margin-top:10px}
-.limpar{background:none;border:none;color:#aaa;margin-top:8px}
+.carrinho{position:fixed;bottom:12px;left:12px;right:12px;background:#1A1A1A;color:white;padding:16px;border-radius:22px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.carrinho input,.carrinho select{width:100%;padding:10px;border-radius:10px;border:none;margin-top:8px;font-size:14px}
+.zap{background:#25D366;color:white;border:none;padding:14px;width:100%;border-radius:14px;font-size:16px;font-weight:700;margin-top:10px}
+.limpar{background:none;border:none;color:#aaa;margin-top:8px;width:100%}
 </style>
 </head>
 <body>
 <header>
-<h1>🍔 Lanches do João</h1>
-<p>O melhor lanche de Jaboatão 😋</p><br>
-<span class="badge">⭐ 4.9 • 30-40 min • Aberto</span>
+<h1>🍔 Lanches do João 👑</h1>
+<p>O melhor lanche de Jaboatão 😋</p>
+<span class="badge">⭐ 4.9 • 30-40 min • Aberto até 23h • Entrega R$ 3</span>
 </header>
 
+<div class="search"><input id="busca" oninput="filtrar()" placeholder="🔍 Buscar lanche... ex: bacon, pizza, açaí"></div>
+<div class="cats">
+<button class="ativo" onclick="cat('tudo',this)">Tudo</button>
+<button onclick="cat('burger',this)">🍔 Burgers</button>
+<button onclick="cat('lanche',this)">🌭 Lanches</button>
+<button onclick="cat('acomp',this)">🍟 Acomp.</button>
+<button onclick="cat('bebida',this)">🥤 Bebidas</button>
+<button onclick="cat('doce',this)">🍰 Doces</button>
+</div>
+
 <div class="container">
-<h2>🔥 Mais pedidos</h2>
+<h2>🔥 Hambúrgueres</h2>
+<div class="card burger"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500"><div class="info"><h3>X-Burger Clássico</h3><p>Pão brioche, blend 160g, cheddar e salada</p><div class="row"><span class="preco">R$ 15</span><button class="add" onclick="add(15,'X-Burger')">+</button></div></div></div>
+<div class="card burger"><img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=500"><div class="info"><h3>X-Tudo Supremo</h3><p>Carne, bacon, ovo, queijo e molho especial</p><div class="row"><span class="preco">R$ 22</span><button class="add" onclick="add(22,'X-Tudo')">+</button></div></div></div>
+<div class="card burger"><img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=500"><div class="info"><h3>X-Bacon Duplo</h3><p>2 carnes, muito bacon crocante e cheddar</p><div class="row"><span class="preco">R$ 26</span><button class="add" onclick="add(26,'X-Bacon Duplo')">+</button></div></div></div>
+<div class="card burger"><img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=500"><div class="info"><h3>X-Frango Crocante</h3><p>Frango empanado, queijo e maionese da casa</p><div class="row"><span class="preco">R$ 18</span><button class="add" onclick="add(18,'X-Frango')">+</button></div></div></div>
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500">
-<div class="info"><h3>X-Burger Clássico</h3><p>Pão brioche, blend 160g, queijo cheddar e salada fresca</p><div class="row"><span class="preco">R$ 15</span><button class="add" onclick="add(15,'X-Burger')">+</button></div></div>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=500">
-<div class="info"><h3>X-Tudo Supremo</h3><p>Carne, bacon crocante, ovo, queijo e molho especial</p><div class="row"><span class="preco">R$ 22</span><button class="add" onclick="add(22,'X-Tudo')">+</button></div></div>
-</div>
-
-<h2>🍟 Acompanhamentos</h2>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=500">
-<div class="info"><h3>Batata com Queijo</h3><p>Batata crocante com muito queijo derretido</p><div class="row"><span class="preco">R$ 10</span><button class="add" onclick="add(10,'Batata')">+</button></div></div>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1629203851122-3726ecdf080e?w=500">
-<div class="info"><h3>Refri Gelado</h3><p>Lata 350ml, estupidamente gelada</p><div class="row"><span class="preco">R$ 6</span><button class="add" onclick="add(6,'Refri')">+</button></div></div>
-</div>
-</div>
-
-<div class="carrinho">
-<div><small>🛒 <span id="pedido">Seu carrinho está vazio</span></small><br><b id="total" style="font-size:21px">Total: R$ 0</b></div>
-<button class="zap" onclick="pedir()">Pedir no WhatsApp 🟢</button>
-<button class="limpar" onclick="limpar()">Limpar pedido</button>
-</div>
-
-<script>
-let total=0; let itens=[];
-function add(preco,nome){
- total+=preco; itens.push(nome+" - R$"+preco);
- document.getElementById("total").innerHTML="Total: R$ "+total;
- document.getElementById("pedido").innerHTML=itens.length+" item(s) no carrinho";
-}
-function limpar(){ total=0; itens=[];
- document.getElementById("total").innerHTML="Total: R$ 0";
- document.getElementById("pedido").innerHTML="Seu carrinho está vazio";
-}
-function pedir(){
- if(itens.length==0){ alert("Adicione um lanche primeiro!"); return; }
- let msg="Olá! Quero pedir:%0A"+itens.join("%0A")+"%0A%0ATotal: R$"+total;
- window.open("https://wa.me/SEU_NUMERO_AQUI?text="+msg,"_blank");
-}
-</script>
-</body>
-</html>
+<h2>🌭 Outros Lanches</h2>
+<div class="card lanche"><img src="https://images.unsplash.com/photo-1612392062631-94d196d2
