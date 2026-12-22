@@ -3,59 +3,81 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lanches do João - SUPREMA 👑</title>
+<title>Lanches do João 👑 O Melhor!</title>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;font-family:'Poppins',Arial}
-body{margin:0;background:#FFF7F0;padding-bottom:220px}
-header{background:linear-gradient(135deg,#FF3D00,#FF8A00);color:white;padding:30px 20px 40px;text-align:center;border-radius:0 0 35px 35px}
-header h1{margin:0;font-size:32px;font-weight:900}
-header p{opacity:.95;margin:6px 0}
-.badge{background:white;color:#FF3D00;padding:6px 14px;border-radius:20px;font-size:13px;font-weight:700;display:inline-block;margin-top:8px}
-.search{max-width:540px;margin:-18px auto 0;padding:0 15px}
-.search input{width:100%;padding:14px 18px;border:none;border-radius:20px;box-shadow:0 5px 20px rgba(0,0,0,.12);font-size:15px;outline:none}
-.cats{max-width:540px;margin:12px auto 0;padding:0 15px;display:flex;gap:8px;overflow-x:auto}
-.cats button{border:none;background:white;padding:9px 16px;border-radius:20px;font-weight:700;white-space:nowrap;box-shadow:0 3px 10px rgba(0,0,0,.08)}
-.cats button.ativo{background:#FF3D00;color:white}
+body{margin:0;background:#FFF8F2;padding-bottom:230px}
+.topo{background:linear-gradient(135deg,#FF2D00,#FF7A00);color:white;padding:30px 20px 55px;text-align:center;border-radius:0 0 35px 35px}
+.topo h1{margin:0;font-size:36px;font-weight:900;line-height:1}
+.topo p{margin:8px 0;opacity:.95}
+.promo{background:#FFD500;color:#000;padding:8px 16px;border-radius:20px;font-weight:900;font-size:13px;display:inline-block;margin-top:8px;box-shadow:0 4px 15px rgba(0,0,0,.2)}
+.busca{max-width:540px;margin:-20px auto 0;padding:0 15px}
+.busca input{width:100%;padding:15px 18px;border:none;border-radius:25px;box-shadow:0 8px 25px rgba(0,0,0,.15);font-size:15px;outline:none}
+.cats{max-width:540px;margin:14px auto 0;padding:0 15px;display:flex;gap:8px;overflow-x:auto}
+.cats button{border:none;background:white;padding:10px 18px;border-radius:25px;font-weight:700;white-space:nowrap;box-shadow:0 3px 12px rgba(0,0,0,.08)}
+.cats button.ativo{background:#FF2D00;color:white}
 .container{max-width:540px;margin:0 auto;padding:15px}
-h2{font-size:19px;margin:20px 5px 10px}
-.card{background:white;border-radius:22px;display:flex;overflow:hidden;margin-bottom:14px;box-shadow:0 8px 25px rgba(0,0,0,.08)}
-.card img{width:135px;height:150px;object-fit:cover}
-.info{padding:13px;flex:1;text-align:left}
-.info h3{margin:0;font-size:17px;font-weight:700}
-.info p{margin:5px 0;color:#888;font-size:12.5px;line-height:1.4}
+h2{font-size:20px;margin:22px 5px 12px}
+.card{background:white;border-radius:26px;display:flex;overflow:hidden;margin-bottom:16px;box-shadow:0 10px 30px rgba(0,0,0,.09)}
+.card img{width:140px;height:155px;object-fit:cover}
+.info{padding:14px;flex:1}
+.info h3{margin:0;font-size:18px;font-weight:900}
+.info p{margin:6px 0;color:#888;font-size:13px;line-height:1.4}
+.stars{color:#FFB800;font-size:12px}
 .row{display:flex;justify-content:space-between;align-items:center;margin-top:10px}
-.preco{font-size:20px;font-weight:900;color:#FF3D00}
-.add{background:#FF3D00;color:white;border:none;width:38px;height:38px;border-radius:50%;font-size:22px;font-weight:900}
-.carrinho{position:fixed;bottom:12px;left:12px;right:12px;background:#1A1A1A;color:white;padding:16px;border-radius:22px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
-.carrinho input,.carrinho select{width:100%;padding:10px;border-radius:10px;border:none;margin-top:8px;font-size:14px}
-.zap{background:#25D366;color:white;border:none;padding:14px;width:100%;border-radius:14px;font-size:16px;font-weight:700;margin-top:10px}
-.limpar{background:none;border:none;color:#aaa;margin-top:8px;width:100%}
+.preco{font-size:21px;font-weight:900;color:#FF2D00}
+.preco s{font-size:12px;color:#aaa;font-weight:400}
+.add{background:linear-gradient(135deg,#FF2D00,#FF7A00);color:white;border:none;width:42px;height:42px;border-radius:50%;font-size:24px;font-weight:900;box-shadow:0 4px 12px rgba(255,45,0,.4)}
+.carrinho{position:fixed;bottom:12px;left:12px;right:12px;background:#111;color:white;padding:16px;border-radius:24px;box-shadow:0 15px 35px rgba(0,0,0,.4)}
+.carrinho input,.carrinho select{width:100%;padding:11px;border-radius:12px;border:none;margin-top:8px;font-size:14px}
+.zap{background:#22C55E;color:white;border:none;padding:15px;width:100%;border-radius:15px;font-size:17px;font-weight:900;margin-top:10px}
+.limpar{background:none;border:none;color:#999;margin-top:8px;width:100%}
 </style>
 </head>
 <body>
-<header>
-<h1>🍔 Lanches do João 👑</h1>
-<p>O melhor lanche de Jaboatão 😋</p>
-<span class="badge">⭐ 4.9 • 30-40 min • Aberto até 23h • Entrega R$ 3</span>
-</header>
-
-<div class="search"><input id="busca" oninput="filtrar()" placeholder="🔍 Buscar lanche... ex: bacon, pizza, açaí"></div>
+<div class="topo">
+<h1>🍔 Lanches<br>do João 👑</h1>
+<p>O melhor lanche de Jaboatão 😋 • ⭐ 4.9 (2.3 mil avaliações)</p>
+<span class="promo">🔥 HOJE: FRETE GRÁTIS acima de R$ 30!</span>
+</div>
+<div class="busca"><input id="busca" oninput="filtrar()" placeholder="🔍 O que você quer comer hoje?"></div>
 <div class="cats">
-<button class="ativo" onclick="cat('tudo',this)">Tudo</button>
+<button class="ativo" onclick="cat('tudo',this)">✨ Tudo</button>
 <button onclick="cat('burger',this)">🍔 Burgers</button>
 <button onclick="cat('lanche',this)">🌭 Lanches</button>
 <button onclick="cat('acomp',this)">🍟 Acomp.</button>
 <button onclick="cat('bebida',this)">🥤 Bebidas</button>
 <button onclick="cat('doce',this)">🍰 Doces</button>
 </div>
-
 <div class="container">
-<h2>🔥 Hambúrgueres</h2>
-<div class="card burger"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500"><div class="info"><h3>X-Burger Clássico</h3><p>Pão brioche, blend 160g, cheddar e salada</p><div class="row"><span class="preco">R$ 15</span><button class="add" onclick="add(15,'X-Burger')">+</button></div></div></div>
-<div class="card burger"><img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=500"><div class="info"><h3>X-Tudo Supremo</h3><p>Carne, bacon, ovo, queijo e molho especial</p><div class="row"><span class="preco">R$ 22</span><button class="add" onclick="add(22,'X-Tudo')">+</button></div></div></div>
-<div class="card burger"><img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=500"><div class="info"><h3>X-Bacon Duplo</h3><p>2 carnes, muito bacon crocante e cheddar</p><div class="row"><span class="preco">R$ 26</span><button class="add" onclick="add(26,'X-Bacon Duplo')">+</button></div></div></div>
-<div class="card burger"><img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=500"><div class="info"><h3>X-Frango Crocante</h3><p>Frango empanado, queijo e maionese da casa</p><div class="row"><span class="preco">R$ 18</span><button class="add" onclick="add(18,'X-Frango')">+</button></div></div></div>
-
-<h2>🌭 Outros Lanches</h2>
-<div class="card lanche"><img src="https://images.unsplash.com/photo-1612392062631-94d196d2
+<h2>🔥 Mais Pedidos da Semana</h2>
+<div class="card burger"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500"><div class="info"><h3>X-Burger Clássico</h3><div class="stars">★★★★★ 4.9</div><p>Pão brioche, blend 160g, cheddar e salada fresca</p><div class="row"><span class="preco"><s>R$ 18</s> R$ 15</span><button class="add" onclick="add(15,'X-Burger')">+</button></div></div></div>
+<div class="card burger"><img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=500"><div class="info"><h3>X-Tudo Supremo 👑</h3><div class="stars">★★★★★ 5.0</div><p>Carne, bacon, ovo, queijo e molho especial da casa</p><div class="row"><span class="preco"><s>R$ 26</s> R$ 22</span><button class="add" onclick="add(22,'X-Tudo')">+</button></div></div></div>
+<div class="card burger"><img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=500"><div class="info"><h3>X-Bacon Duplo</h3><div class="stars">★★★★★ 4.8</div><p>2 carnes, muito bacon crocante e cheddar cremoso</p><div class="row"><span class="preco">R$ 26</span><button class="add" onclick="add(26,'X-Bacon Duplo')">+</button></div></div></div>
+<div class="card burger"><img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=500"><div class="info"><h3>X-Frango Crocante</h3><div class="stars">★★★★★ 4.9</div><p>Frango empanado super crocante e maionese da casa</p><div class="row"><span class="preco">R$ 18</span><button class="add" onclick="add(18,'X-Frango')">+</button></div></div></div>
+<h2>🌭 Lanches</h2>
+<div class="card lanche"><img src="https://images.unsplash.com/photo-1612392062631-94d196d2e5b5?w=500"><div class="info"><h3>Hot Dog Completo</h3><div class="stars">★★★★★ 4.7</div><p>Salsicha, purê, milho, batata palha e molhos</p><div class="row"><span class="preco">R$ 12</span><button class="add" onclick="add(12,'Hot Dog')">+</button></div></div></div>
+<div class="card lanche"><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500"><div class="info"><h3>Pizza Fatia Calabresa</h3><div class="stars">★★★★★ 4.8</div><p>Fatia grande, muito queijo e calabresa</p><div class="row"><span class="preco">R$ 10</span><button class="add" onclick="add(10,'Pizza')">+</button></div></div></div>
+<h2>🍟 Acompanhamentos</h2>
+<div class="card acomp"><img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=500"><div class="info"><h3>Batata com Queijo</h3><div class="stars">★★★★★ 4.9</div><p>Batata crocante com muito queijo derretido</p><div class="row"><span class="preco">R$ 10</span><button class="add" onclick="add(10,'Batata')">+</button></div></div></div>
+<div class="card acomp"><img src="https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?w=500"><div class="info"><h3>Nuggets - 6 un</h3><div class="stars">★★★★★ 4.8</div><p>Nuggets crocantes com molho barbecue</p><div class="row"><span class="preco">R$ 12</span><button class="add" onclick="add(12,'Nuggets')">+</button></div></div></div>
+<h2>🥤 Bebidas e Doces</h2>
+<div class="card bebida"><img src="https://images.unsplash.com/photo-1629203851122-3726ecdf080e?w=500"><div class="info"><h3>Refri Gelado</h3><div class="stars">★★★★★ 5.0</div><p>Lata 350ml, estupidamente gelada</p><div class="row"><span class="preco">R$ 6</span><button class="add" onclick="add(6,'Refri')">+</button></div></div></div>
+<div class="card bebida"><img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=500"><div class="info"><h3>Milkshake Chocolate</h3><div class="stars">★★★★★ 4.9</div><p>Cremoso, com cobertura de chocolate</p><div class="row"><span class="preco">R$ 14</span><button class="add" onclick="add(14,'Milkshake')">+</button></div></div></div>
+<div class="card doce"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=500"><div class="info"><h3>Açaí 500ml</h3><div class="stars">★★★★★ 4.9</div><p>Açaí com banana, granola e leite ninho</p><div class="row"><span class="preco">R$ 16</span><button class="add" onclick="add(16,'Acai')">+</button></div></div></div>
+<div class="card doce"><img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=500"><div class="info"><h3>Brownie com Sorvete</h3><div class="stars">★★★★★ 5.0</div><p>Brownie quentinho + sorvete de baunilha</p><div class="row"><span class="preco">R$ 13</span><button class="add" onclick="add(13,'Brownie')">+</button></div></div></div>
+</div>
+<div class="carrinho">
+<div>🛒 <span id="pedido">Seu carrinho está vazio</span> • <b id="total">Total: R$ 0</b></div>
+<input id="endereco" placeholder="📍 Seu endereço + número da casa">
+<select id="pagamento"><option>💳 Pix</option><option>💵 Dinheiro</option><option>💳 Cartão na entrega</option></select>
+<button class="zap" onclick="pedir()">Pedir no WhatsApp 🟢</button>
+<button class="limpar" onclick="limpar()">Limpar pedido</button>
+</div>
+<script>
+let total=0; let itens=[];
+function add(preco,nome){
+ total+=preco; itens.push(nome+" - R$"+preco);
+ let frete=total>=30?0:3;
+ document.getElementById("total").innerHTML="Total: R$ "+(total+frete)+(frete==0?" (Frete Grátis!)":"
