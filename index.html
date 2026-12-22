@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lanches do João</title>
+<style>
+body{font-family:Arial;background:#fff3e0;margin:0;padding:20px;text-align:center}
+h1{color:#e65100}
+.card{background:white;padding:15px;margin:10px;border-radius:15px;box-shadow:0 2px 10px #ccc}
+button{background:#ff6d00;color:white;border:none;padding:10px 20px;border-radius:20px;font-size:16px}
+#total{font-size:22px;font-weight:bold;margin-top:20px}
+</style>
+</head>
+<body>
+<h1>🍔 Lanches do João</h1>
+<p>Os melhores lanches da cidade!</p>
+
+<div class="card">
+<h3>X-Burger - R$ 15</h3>
+<button onclick="add(15,'X-Burger')">Adicionar</button>
+</div>
+
+<div class="card">
+<h3>X-Tudo - R$ 22</h3>
+<button onclick="add(22,'X-Tudo')">Adicionar</button>
+</div>
+
+<div class="card">
+<h3>Batata Frita - R$ 10</h3>
+<button onclick="add(10,'Batata')">Adicionar</button>
+</div>
+
+<div id="total">Total: R$ 0</div>
+<p id="pedido"></p>
+<button onclick="limpar()">Limpar Pedido</button>
+
+<script>
+let total=0;
+let lista="";
+function add(preco,nome){
+ total+=preco;
+ lista+=nome+" - R$"+preco+"<br>";
+ document.getElementById("total").innerHTML="Total: R$ "+total;
+ document.getElementById("pedido").innerHTML=lista;
+}
+function limpar(){
+ total=0; lista="";
+ document.getElementById("total").innerHTML="Total: R$ 0";
+ document.getElementById("pedido").innerHTML="";
+}
+</script>
+</body>
+</html>
