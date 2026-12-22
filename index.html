@@ -3,74 +3,85 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lanches do João</title>
+<title>Lanches do João 🍔</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}
-body{font-family:Arial;background:#fff8f0;margin:0;padding:0;text-align:center}
-header{background:linear-gradient(135deg,#ff6d00,#ffab00);color:white;padding:30px 15px;border-radius:0 0 30px 30px}
-header h1{margin:0;font-size:32px}
-header p{margin:5px 0 0;opacity:.9}
-.container{padding:15px;max-width:500px;margin:0 auto}
-.card{background:white;padding:20px;margin:15px 0;border-radius:20px;box-shadow:0 4px 15px rgba(0,0,0,.1);text-align:left;display:flex;justify-content:space-between;align-items:center}
-.card h3{margin:0;font-size:19px}
-.card span{color:#888;font-size:14px}
-.emoji{font-size:45px}
-button{background:#ff6d00;color:white;border:none;padding:12px 20px;border-radius:25px;font-size:15px;font-weight:bold}
-.carrinho{background:white;padding:20px;margin:15px 0;border-radius:20px;box-shadow:0 4px 15px rgba(0,0,0,.1)}
-#total{font-size:24px;font-weight:bold;color:#e65100}
-.limpar{background:#eee;color:#333}
+*{box-sizing:border-box;font-family:'Poppins',Arial}
+body{margin:0;background:#FFF7F0;padding-bottom:130px}
+header{background:linear-gradient(135deg,#FF3D00,#FF8A00);color:white;padding:35px 20px 45px;text-align:center;border-radius:0 0 35px 35px}
+header h1{margin:0;font-size:34px;font-weight:900;letter-spacing:-1px}
+header p{opacity:.95;margin:8px 0}
+.badge{background:rgba(255,255,255,.25);padding:6px 14px;border-radius:20px;font-size:13px;font-weight:700}
+.container{max-width:540px;margin:-20px auto 0;padding:15px}
+h2{font-size:18px;margin:15px 5px 10px}
+.card{background:white;border-radius:22px;display:flex;overflow:hidden;margin-bottom:14px;box-shadow:0 8px 25px rgba(0,0,0,.08)}
+.card img{width:135px;height:145px;object-fit:cover}
+.info{padding:13px;flex:1;text-align:left}
+.info h3{margin:0;font-size:17px;font-weight:700}
+.info p{margin:5px 0;color:#888;font-size:12.5px;line-height:1.4}
+.row{display:flex;justify-content:space-between;align-items:center;margin-top:10px}
+.preco{font-size:20px;font-weight:900;color:#FF3D00}
+.add{background:#FF3D00;color:white;border:none;width:38px;height:38px;border-radius:50%;font-size:22px;font-weight:900}
+.carrinho{position:fixed;bottom:12px;left:12px;right:12px;background:#1A1A1A;color:white;padding:16px;border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,.3);text-align:center}
+.carrinho small{opacity:.7}
+.zap{background:#25D366;color:white;border:none;padding:13px;width:100%;border-radius:14px;font-size:16px;font-weight:700;margin-top:10px}
+.limpar{background:none;border:none;color:#aaa;margin-top:8px}
 </style>
 </head>
 <body>
 <header>
 <h1>🍔 Lanches do João</h1>
-<p>Os melhores lanches da cidade • Aberto até 23h</p>
+<p>O melhor lanche de Jaboatão 😋</p><br>
+<span class="badge">⭐ 4.9 • 30-40 min • Aberto</span>
 </header>
 
 <div class="container">
+<h2>🔥 Mais pedidos</h2>
+
 <div class="card">
-<div><div class="emoji">🍔</div><h3>X-Burger</h3><span>Pão, carne, queijo e salada</span><br><b>R$ 15</b></div>
-<button onclick="add(15,'X-Burger')">+ Adicionar</button>
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500">
+<div class="info"><h3>X-Burger Clássico</h3><p>Pão brioche, blend 160g, queijo cheddar e salada fresca</p><div class="row"><span class="preco">R$ 15</span><button class="add" onclick="add(15,'X-Burger')">+</button></div></div>
 </div>
 
 <div class="card">
-<div><div class="emoji">🍔</div><h3>X-Tudo</h3><span>Tudo que tem direito!</span><br><b>R$ 22</b></div>
-<button onclick="add(22,'X-Tudo')">+ Adicionar</button>
+<img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=500">
+<div class="info"><h3>X-Tudo Supremo</h3><p>Carne, bacon crocante, ovo, queijo e molho especial</p><div class="row"><span class="preco">R$ 22</span><button class="add" onclick="add(22,'X-Tudo')">+</button></div></div>
+</div>
+
+<h2>🍟 Acompanhamentos</h2>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=500">
+<div class="info"><h3>Batata com Queijo</h3><p>Batata crocante com muito queijo derretido</p><div class="row"><span class="preco">R$ 10</span><button class="add" onclick="add(10,'Batata')">+</button></div></div>
 </div>
 
 <div class="card">
-<div><div class="emoji">🍟</div><h3>Batata Frita</h3><span>Crocante e sequinha</span><br><b>R$ 10</b></div>
-<button onclick="add(10,'Batata')">+ Adicionar</button>
+<img src="https://images.unsplash.com/photo-1629203851122-3726ecdf080e?w=500">
+<div class="info"><h3>Refri Gelado</h3><p>Lata 350ml, estupidamente gelada</p><div class="row"><span class="preco">R$ 6</span><button class="add" onclick="add(6,'Refri')">+</button></div></div>
 </div>
-
-<div class="card">
-<div><div class="emoji">🥤</div><h3>Refrigerante</h3><span>Geladinho</span><br><b>R$ 6</b></div>
-<button onclick="add(6,'Refrigerante')">+ Adicionar</button>
 </div>
 
 <div class="carrinho">
-<h3>🛒 Seu Pedido</h3>
-<p id="pedido">Nenhum item ainda...</p>
-<div id="total">Total: R$ 0</div>
-<br>
-<button class="limpar" onclick="limpar()">Limpar Pedido</button>
-</div>
+<div><small>🛒 <span id="pedido">Seu carrinho está vazio</span></small><br><b id="total" style="font-size:21px">Total: R$ 0</b></div>
+<button class="zap" onclick="pedir()">Pedir no WhatsApp 🟢</button>
+<button class="limpar" onclick="limpar()">Limpar pedido</button>
 </div>
 
 <script>
-let total=0;
-let lista="";
+let total=0; let itens=[];
 function add(preco,nome){
- total+=preco;
- if(lista=="") lista=nome+" - R$"+preco;
- else lista+="<br>"+nome+" - R$"+preco;
+ total+=preco; itens.push(nome+" - R$"+preco);
  document.getElementById("total").innerHTML="Total: R$ "+total;
- document.getElementById("pedido").innerHTML=lista;
+ document.getElementById("pedido").innerHTML=itens.length+" item(s) no carrinho";
 }
-function limpar(){
- total=0; lista="";
+function limpar(){ total=0; itens=[];
  document.getElementById("total").innerHTML="Total: R$ 0";
- document.getElementById("pedido").innerHTML="Nenhum item ainda...";
+ document.getElementById("pedido").innerHTML="Seu carrinho está vazio";
+}
+function pedir(){
+ if(itens.length==0){ alert("Adicione um lanche primeiro!"); return; }
+ let msg="Olá! Quero pedir:%0A"+itens.join("%0A")+"%0A%0ATotal: R$"+total;
+ window.open("https://wa.me/SEU_NUMERO_AQUI?text="+msg,"_blank");
 }
 </script>
 </body>
